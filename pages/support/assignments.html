@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Duty Assignments | ASURA Academy</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark">
+  <div class="container-fluid px-4">
+    <a class="navbar-brand" href="../../">ASURA Academy</a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="mainNavbar">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center gap-1">
+        <li class="nav-item"><a class="nav-link" href="../../">Home</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Portals</a>
+          <ul class="dropdown-menu dropdown-menu-end">
+            <li><a class="dropdown-item" href="../admin/dashboard.html">🛡️ Admin Portal</a></li>
+            <li><a class="dropdown-item" href="../teacher/dashboard.html">📚 Teacher Portal</a></li>
+            <li><a class="dropdown-item" href="../parent/dashboard.html">👨‍👩‍👧 Parent Portal</a></li>
+            <li><a class="dropdown-item" href="../student/dashboard.html">🎓 Student Portal</a></li>
+            <li><a class="dropdown-item" href="../librarian/dashboard.html">📖 Librarian Portal</a></li>
+            <li><a class="dropdown-item active" href="dashboard.html">🧑‍💼 Support Staff Portal</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="../auth/login.html">Login</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container-fluid page-content px-4">
+  <div class="row g-4">
+    <aside class="col-lg-3 col-xl-2">
+      <div class="sidebar-card">
+        <div class="sidebar-header">🧑‍💼 Support Staff</div>
+        <ul class="nav flex-column p-2">
+          <li class="nav-item"><a class="nav-link" href="dashboard.html"><span class="link-icon">🏠</span> Dashboard</a></li>
+          <li class="nav-item"><a class="nav-link" href="departments.html"><span class="link-icon">🏢</span> Departments</a></li>
+          <li class="nav-item"><a class="nav-link active" href="assignments.html"><span class="link-icon">📝</span> Assignments</a></li>
+          <li class="nav-item"><a class="nav-link" href="requests.html"><span class="link-icon">📬</span> Work Requests</a></li>
+          <li class="nav-item"><a class="nav-link" href="payroll.html"><span class="link-icon">💰</span> Payroll</a></li>
+          <li class="nav-item"><a class="nav-link" href="inventory.html"><span class="link-icon">📦</span> Inventory</a></li>
+          <li class="nav-item"><a class="nav-link" href="activities.html"><span class="link-icon">⚽</span> Co-Curricular</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <main class="col-lg-9 col-xl-10">
+      <div class="page-header mb-4">
+        <h1>Duty Assignments</h1>
+        <p>View and manage daily duty rosters, shift schedules, and task allocations for all support staff.</p>
+        <span class="page-icon">📝</span>
+      </div>
+
+      <!-- Stats -->
+      <div class="row g-3 mb-4">
+        <div class="col-6 col-lg-3">
+          <div class="stat-card green">
+            <div class="stat-icon">✅</div>
+            <div><div class="stat-value">38</div><div class="stat-label">On Duty Today</div></div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="stat-card gold">
+            <div class="stat-icon">🔄</div>
+            <div><div class="stat-value">12</div><div class="stat-label">Shifts Running</div></div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="stat-card teal">
+            <div class="stat-icon">⏳</div>
+            <div><div class="stat-value">5</div><div class="stat-label">Pending Cover</div></div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="stat-card indigo">
+            <div class="stat-icon">📋</div>
+            <div><div class="stat-value">7</div><div class="stat-label">Tasks Assigned</div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Today's Roster -->
+      <div class="card-custom p-4 mb-4">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+          <h5 class="mb-0">Today's Duty Roster — <span style="color:var(--accent-gold)">Friday, 6 June 2026</span></h5>
+          <button class="btn btn-primary btn-sm">+ Add Assignment</button>
+        </div>
+        <div class="table-responsive">
+          <table class="table table-dark table-hover align-middle mb-0" style="--bs-table-bg: transparent; --bs-table-hover-bg: rgba(255,255,255,.06);">
+            <thead style="border-bottom: 1px solid rgba(255,255,255,.15);">
+              <tr>
+                <th>Staff Member</th>
+                <th>Department</th>
+                <th>Duty / Role</th>
+                <th>Shift</th>
+                <th>Location</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody style="color:rgba(255,255,255,.85);">
+              <tr>
+                <td><strong>Ssemakula John</strong></td>
+                <td>Security</td>
+                <td>Main Gate Guard</td>
+                <td>06:00 – 14:00</td>
+                <td>Front Gate</td>
+                <td><span class="badge bg-success">Active</span></td>
+              </tr>
+              <tr>
+                <td><strong>Nakato Prossy</strong></td>
+                <td>Student Services</td>
+                <td>Student Reception</td>
+                <td>07:30 – 15:30</td>
+                <td>Admin Block</td>
+                <td><span class="badge bg-success">Active</span></td>
+              </tr>
+              <tr>
+                <td><strong>Okello David</strong></td>
+                <td>Maintenance</td>
+                <td>Block B Repairs</td>
+                <td>08:00 – 16:00</td>
+                <td>Block B</td>
+                <td><span class="badge bg-warning text-dark">In Progress</span></td>
+              </tr>
+              <tr>
+                <td><strong>Auma Grace</strong></td>
+                <td>Admissions</td>
+                <td>Records Filing</td>
+                <td>08:00 – 16:00</td>
+                <td>Records Office</td>
+                <td><span class="badge bg-success">Active</span></td>
+              </tr>
+              <tr>
+                <td><strong>Mugisha Peter</strong></td>
+                <td>Transport</td>
+                <td>School Bus — Route 2</td>
+                <td>06:30 – 09:00 / 15:30 – 18:00</td>
+                <td>Bus Yard</td>
+                <td><span class="badge bg-secondary">Standby</span></td>
+              </tr>
+              <tr>
+                <td><strong>Nantume Fiona</strong></td>
+                <td>Finance</td>
+                <td>Fee Collection Desk</td>
+                <td>08:30 – 16:30</td>
+                <td>Finance Office</td>
+                <td><span class="badge bg-success">Active</span></td>
+              </tr>
+              <tr>
+                <td><strong>Byaruhanga Tom</strong></td>
+                <td>ICT</td>
+                <td>Lab Supervision</td>
+                <td>08:00 – 17:00</td>
+                <td>Computer Lab</td>
+                <td><span class="badge bg-success">Active</span></td>
+              </tr>
+              <tr>
+                <td><strong>Akello Rose</strong></td>
+                <td>Maintenance</td>
+                <td>Sanitation & Grounds</td>
+                <td>06:00 – 14:00</td>
+                <td>School Compound</td>
+                <td><span class="badge bg-danger">Cover Needed</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Shift Overview & Quick Assign -->
+      <div class="row g-3">
+        <div class="col-md-6">
+          <div class="card-custom p-4 h-100">
+            <h5 class="mb-3">Weekly Shift Summary</h5>
+            <ul class="feature-list mb-0">
+              <li>Morning Shift (06:00–14:00) — <strong>18 staff</strong></li>
+              <li>Day Shift (08:00–16:00) — <strong>45 staff</strong></li>
+              <li>Afternoon Shift (14:00–22:00) — <strong>12 staff</strong></li>
+              <li>Night Shift (22:00–06:00) — <strong>8 staff (Security only)</strong></li>
+              <li>Weekend Standby — <strong>14 staff</strong></li>
+              <li>On Leave This Week — <strong>6 staff</strong></li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card-custom p-4 h-100">
+            <h5 class="mb-3">Cover Requests Pending</h5>
+            <div class="info-block mb-3">
+              <span class="info-icon">🔴</span>
+              <div>
+                <h6>Sanitation & Grounds</h6>
+                <p>Akello Rose — sick leave. Cover required from 06:00 today.</p>
+              </div>
+            </div>
+            <div class="info-block mb-3">
+              <span class="info-icon">🟡</span>
+              <div>
+                <h6>Kitchen Supervisor</h6>
+                <p>Absent without notification. Awaiting HR confirmation.</p>
+              </div>
+            </div>
+            <div class="info-block">
+              <span class="info-icon">🟡</span>
+              <div>
+                <h6>Block D Security</h6>
+                <p>Staff on compassionate leave. Short cover needed from 14:00.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+
+<footer>
+  <div class="container">
+    <div class="footer-bottom">© 2026 <span>ASURA Academy</span> — School Management System. Kampala, Uganda.</div>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../../assets/js/scripts.js"></script>
+</body>
+</html>

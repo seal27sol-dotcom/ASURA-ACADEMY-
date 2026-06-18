@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Students | ASURA Academy</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark">
+  <div class="container-fluid px-4">
+    <a class="navbar-brand" href="../../">ASURA Academy</a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="mainNavbar">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center gap-1">
+        <li class="nav-item"><a class="nav-link" href="../../">Home</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Portals</a>
+          <ul class="dropdown-menu dropdown-menu-end">
+            <li><a class="dropdown-item" href="dashboard.html">🛡️ Admin</a></li>
+            <li><a class="dropdown-item" href="../teacher/dashboard.html">📚 Teacher</a></li>
+            <li><a class="dropdown-item" href="../parent/dashboard.html">👨‍👩‍👧 Parent</a></li>
+            <li><a class="dropdown-item" href="../student/dashboard.html">🎓 Student</a></li>
+            <li><a class="dropdown-item" href="../librarian/dashboard.html">📖 Librarian</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="../auth/login.html">Login</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<div class="container-fluid page-content px-4">
+  <div class="row g-4">
+    <aside class="col-lg-3 col-xl-2">
+      <div class="sidebar-card">
+        <div class="sidebar-header">🛡️ Admin Tools</div>
+        <ul class="nav flex-column p-2">
+          <li class="nav-item"><a class="nav-link" href="dashboard.html"><span class="link-icon">🏠</span> Dashboard</a></li>
+          <li class="nav-item"><a class="nav-link" href="students.html"><span class="link-icon">🎓</span> Students</a></li>
+          <li class="nav-item"><a class="nav-link" href="staff.html"><span class="link-icon">👩‍🏫</span> Staff</a></li>
+          <li class="nav-item"><a class="nav-link" href="subjects.html"><span class="link-icon">📖</span> Subjects</a></li>
+          <li class="nav-item"><a class="nav-link" href="classes.html"><span class="link-icon">🏫</span> Classes</a></li>
+          <li class="nav-item"><a class="nav-link" href="attendance.html"><span class="link-icon">📅</span> Attendance</a></li>
+          <li class="nav-item"><a class="nav-link" href="exams.html"><span class="link-icon">📝</span> Exams</a></li>
+          <li class="nav-item"><a class="nav-link" href="fees.html"><span class="link-icon">💰</span> Fees</a></li>
+          <li class="nav-item"><a class="nav-link" href="reports.html"><span class="link-icon">📊</span> Reports</a></li>
+          <li class="nav-item"><a class="nav-link" href="library.html"><span class="link-icon">📚</span> Library</a></li>
+          <li class="nav-item"><a class="nav-link" href="inventory.html"><span class="link-icon">📦</span> Inventory</a></li>
+        </ul>
+      </div>
+    </aside>
+    <main class="col-lg-9 col-xl-10">
+      <div class="page-header mb-4"><h1>Student Management</h1><p>Search, enrol and manage all student records</p><span class="page-icon">🎓</span></div>
+      
+<div class="d-flex flex-wrap gap-2 mb-4 align-items-center">
+  <input type="text" class="form-control search-input" placeholder="🔍 Search students...">
+  <select class="form-select" style="width:auto;"><option>All Classes</option><option>Senior 1</option><option>Senior 2</option><option>Senior 3</option><option>Senior 4</option><option>Senior 5</option><option>Senior 6</option></select>
+  <button class="btn btn-primary ms-auto">+ Enrol New Student</button>
+</div>
+<div class="card-custom p-4">
+<table class="table-asura">
+<thead><tr><th>Reg. No.</th><th>Full Name</th><th>Class</th><th>Gender</th><th>Fees Status</th><th>Actions</th></tr></thead>
+<tbody>
+<tr><td>ASU/2023/0412</td><td>Nakato Sarah Aisha</td><td>S.4 West</td><td>Female</td><td><span class="badge-asura badge-green">Cleared</span></td><td><button class="btn btn-outline-primary btn-sm">View</button></td></tr>
+<tr><td>ASU/2023/0413</td><td>Ssekandi Brian</td><td>S.4 West</td><td>Male</td><td><span class="badge-asura badge-green">Cleared</span></td><td><button class="btn btn-outline-primary btn-sm">View</button></td></tr>
+<tr><td>ASU/2023/0414</td><td>Auma Grace Atim</td><td>S.3 East</td><td>Female</td><td><span class="badge-asura badge-red">Balance: 200,000</span></td><td><button class="btn btn-outline-primary btn-sm">View</button></td></tr>
+<tr><td>ASU/2023/0415</td><td>Okello Dennis</td><td>S.5 Science</td><td>Male</td><td><span class="badge-asura badge-green">Cleared</span></td><td><button class="btn btn-outline-primary btn-sm">View</button></td></tr>
+<tr><td>ASU/2023/0416</td><td>Namutebi Joan</td><td>S.2 North</td><td>Female</td><td><span class="badge-asura badge-gold">Partial</span></td><td><button class="btn btn-outline-primary btn-sm">View</button></td></tr>
+<tr><td>ASU/2023/0417</td><td>Waiswa Paul</td><td>S.6 Arts</td><td>Male</td><td><span class="badge-asura badge-green">Cleared</span></td><td><button class="btn btn-outline-primary btn-sm">View</button></td></tr>
+</tbody>
+</table>
+</div>
+    </main>
+  </div>
+</div>
+<footer><div class="container"><div class="footer-bottom">© 2026 <span>ASURA Academy</span> — School Management System. Kampala, Uganda.</div></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../../assets/js/scripts.js"></script>
+</body></html>

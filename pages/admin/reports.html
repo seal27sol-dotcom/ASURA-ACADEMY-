@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reports | ASURA Academy</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark">
+  <div class="container-fluid px-4"><a class="navbar-brand" href="../../">ASURA Academy</a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="mainNavbar">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center gap-1">
+        <li class="nav-item"><a class="nav-link" href="../../">Home</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Portals</a>
+          <ul class="dropdown-menu dropdown-menu-end">
+            <li><a class="dropdown-item" href="dashboard.html">🛡️ Admin</a></li>
+            <li><a class="dropdown-item" href="../teacher/dashboard.html">📚 Teacher</a></li>
+            <li><a class="dropdown-item" href="../parent/dashboard.html">👨‍👩‍👧 Parent</a></li>
+            <li><a class="dropdown-item" href="../student/dashboard.html">🎓 Student</a></li>
+            <li><a class="dropdown-item" href="../librarian/dashboard.html">📖 Librarian</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="../auth/login.html">Login</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<div class="container-fluid page-content px-4">
+  <div class="row g-4">
+    <aside class="col-lg-3 col-xl-2">
+      <div class="sidebar-card">
+        <div class="sidebar-header">🛡️ Admin Tools</div>
+        <ul class="nav flex-column p-2">
+          <li class="nav-item"><a class="nav-link" href="dashboard.html"><span class="link-icon">🏠</span> Dashboard</a></li>
+          <li class="nav-item"><a class="nav-link" href="students.html"><span class="link-icon">🎓</span> Students</a></li>
+          <li class="nav-item"><a class="nav-link" href="staff.html"><span class="link-icon">👩‍🏫</span> Staff</a></li>
+          <li class="nav-item"><a class="nav-link" href="subjects.html"><span class="link-icon">📖</span> Subjects</a></li>
+          <li class="nav-item"><a class="nav-link" href="classes.html"><span class="link-icon">🏫</span> Classes</a></li>
+          <li class="nav-item"><a class="nav-link" href="attendance.html"><span class="link-icon">📅</span> Attendance</a></li>
+          <li class="nav-item"><a class="nav-link" href="exams.html"><span class="link-icon">📝</span> Exams</a></li>
+          <li class="nav-item"><a class="nav-link" href="fees.html"><span class="link-icon">💰</span> Fees</a></li>
+          <li class="nav-item"><a class="nav-link active" href="reports.html"><span class="link-icon">📊</span> Reports</a></li>
+          <li class="nav-item"><a class="nav-link" href="library.html"><span class="link-icon">📚</span> Library</a></li>
+          <li class="nav-item"><a class="nav-link" href="inventory.html"><span class="link-icon">📦</span> Inventory</a></li>
+        </ul>
+      </div>
+    </aside>
+    <main class="col-lg-9 col-xl-10">
+      <div class="page-header mb-4"><h1>Reports &amp; Analytics</h1><p>Generate academic, attendance, finance and operational reports</p><span class="page-icon">📊</span></div>
+
+      <!-- Filter bar -->
+      <div class="card-custom p-3 mb-4 d-flex flex-wrap gap-2 align-items-center">
+        <span style="color:rgba(255,255,255,.8); font-weight:600; font-size:.9rem;">Filter:</span>
+        <select class="form-select" style="width:auto; background:rgba(255,255,255,.92); color:#1a2e1a;">
+          <option>Term II 2026</option><option>Term I 2026</option><option>Term III 2025</option>
+        </select>
+        <select class="form-select" style="width:auto; background:rgba(255,255,255,.92); color:#1a2e1a;">
+          <option>All Classes</option><option>Senior 1</option><option>Senior 2</option><option>Senior 3</option><option>Senior 4</option><option>Senior 5</option><option>Senior 6</option>
+        </select>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="feature-card">
+            <div class="fc-icon">📊</div>
+            <h5>Academic Report</h5>
+            <p>Term results summary by class, subject and student performance analysis.</p>
+            <button class="btn btn-primary btn-sm mt-2" onclick="generateReport('Academic')">Generate →</button>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="feature-card">
+            <div class="fc-icon">📅</div>
+            <h5>Attendance Report</h5>
+            <p>Daily, weekly and termly attendance summaries for students and staff.</p>
+            <button class="btn btn-primary btn-sm mt-2" onclick="generateReport('Attendance')">Generate →</button>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="feature-card">
+            <div class="fc-icon">💰</div>
+            <h5>Finance Report</h5>
+            <p>Fee collections, outstanding balances and expenditure summary.</p>
+            <button class="btn btn-primary btn-sm mt-2" onclick="generateReport('Finance')">Generate →</button>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="feature-card">
+            <div class="fc-icon">👩‍🏫</div>
+            <h5>Staff Report</h5>
+            <p>Staff deployment, teaching loads and HR summary reports.</p>
+            <button class="btn btn-primary btn-sm mt-2" onclick="generateReport('Staff')">Generate →</button>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="feature-card">
+            <div class="fc-icon">📚</div>
+            <h5>Library Report</h5>
+            <p>Book inventory, borrowing statistics and overdue analysis.</p>
+            <button class="btn btn-primary btn-sm mt-2" onclick="generateReport('Library')">Generate →</button>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="feature-card">
+            <div class="fc-icon">📦</div>
+            <h5>Inventory Report</h5>
+            <p>School assets, equipment and consumables usage report.</p>
+            <button class="btn btn-primary btn-sm mt-2" onclick="generateReport('Inventory')">Generate →</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Generated report preview area -->
+      <div id="reportPreview" class="card-custom p-4 mt-4" style="display:none;">
+        <div class="d-flex align-items-center justify-content-between mb-3">
+          <h5 id="reportTitle" class="mb-0">Report</h5>
+          <button class="btn btn-outline-primary btn-sm" onclick="downloadReport()">📥 Download CSV</button>
+        </div>
+        <div id="reportContent"></div>
+      </div>
+    </main>
+  </div>
+</div>
+
+<!-- Toast -->
+<div class="position-fixed bottom-0 end-0 p-3" style="z-index:9999">
+  <div id="reportToast" class="toast align-items-center text-white bg-success border-0">
+    <div class="d-flex">
+      <div class="toast-body" id="toastMsg">Report generated.</div>
+      <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+    </div>
+  </div>
+</div>
+
+<footer><div class="container"><div class="footer-bottom">© 2026 <span>ASURA Academy</span> — School Management System. Kampala, Uganda.</div></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../../assets/js/scripts.js"></script>
+<script>
+const reportData = {
+  Academic: {
+    headers: ['Class','Top Student','Avg Mark','Pass Rate','Distinction'],
+    rows: [['S.4 West','Nakato Sarah','76%','92%','14'],['S.3 East','Waiswa Paul','71%','88%','9'],['S.5 Science','Okello Dennis','79%','95%','22']]
+  },
+  Attendance: {
+    headers: ['Class','Total','Present','Absent','Late','Rate'],
+    rows: [['S.1','210','202','6','2','96%'],['S.2','205','196','7','2','95%'],['S.3','198','188','8','2','95%']]
+  },
+  Finance: {
+    headers: ['Class','Total Due','Collected','Outstanding','% Cleared'],
+    rows: [['S.4','UGX 218M','UGX 206M','UGX 12M','94%'],['S.3','UGX 196M','UGX 181M','UGX 15M','92%'],['S.5','UGX 228M','UGX 212M','UGX 16M','93%']]
+  },
+  Staff: {
+    headers: ['Role','Count','On Leave','Active','Load'],
+    rows: [['Teacher','64','2','62','18hrs/wk'],['Admin','12','1','11','—'],['Support','20','0','20','—']]
+  },
+  Library: {
+    headers: ['Category','Total Books','On Loan','Overdue','Available'],
+    rows: [['Fiction','1200','84','12','1116'],['Science','640','52','6','588'],['Reference','320','18','2','302']]
+  },
+  Inventory: {
+    headers: ['Item','Quantity','Condition','Last Checked','Status'],
+    rows: [['Desks','1400','Good','2026-05-10','✅ OK'],['Projectors','24','Fair','2026-05-10','⚠️ 3 Need Repair'],['Lab Equipment','340','Good','2026-04-28','✅ OK']]
+  }
+};
+let currentReport = '';
+function generateReport(type) {
+  currentReport = type;
+  const data = reportData[type];
+  const headerRow = '<thead><tr>' + data.headers.map(h=>`<th>${h}</th>`).join('') + '</tr></thead>';
+  const bodyRows = data.rows.map(r=>'<tr>'+r.map(c=>`<td>${c}</td>`).join('')+'</tr>').join('');
+  document.getElementById('reportTitle').textContent = '📊 ' + type + ' Report — Term II 2026';
+  document.getElementById('reportContent').innerHTML = `<table class="table-asura"><${headerRow}<tbody>${bodyRows}</tbody></table>`;
+  document.getElementById('reportPreview').style.display = 'block';
+  document.getElementById('reportPreview').scrollIntoView({behavior:'smooth'});
+  document.getElementById('toastMsg').textContent = '✅ ' + type + ' report generated!';
+  new bootstrap.Toast(document.getElementById('reportToast')).show();
+}
+function downloadReport() {
+  if (!currentReport) return;
+  const data = reportData[currentReport];
+  const csv = [data.headers, ...data.rows].map(r=>r.join(',')).join('\n');
+  const a = document.createElement('a'); a.href='data:text/csv,'+encodeURIComponent(csv);
+  a.download=currentReport.toLowerCase()+'_report_term2_2026.csv'; a.click();
+}
+</script>
+</body></html>

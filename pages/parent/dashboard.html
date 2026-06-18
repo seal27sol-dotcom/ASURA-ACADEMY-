@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Parent Dashboard | ASURA Academy</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark">
+  <div class="container-fluid px-4">
+    <a class="navbar-brand" href="../../">ASURA Academy</a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="mainNavbar">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center gap-1">
+        <li class="nav-item"><a class="nav-link" href="../../">Home</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Portals</a>
+          <ul class="dropdown-menu dropdown-menu-end">
+            <li><a class="dropdown-item" href="../admin/dashboard.html">🛡️ Admin Portal</a></li>
+            <li><a class="dropdown-item" href="../teacher/dashboard.html">📚 Teacher Portal</a></li>
+            <li><a class="dropdown-item" href="dashboard.html">👨‍👩‍👧 Parent Portal</a></li>
+            <li><a class="dropdown-item" href="../student/dashboard.html">🎓 Student Portal</a></li>
+            <li><a class="dropdown-item" href="../librarian/dashboard.html">📖 Librarian Portal</a></li>
+            <li><a class="dropdown-item" href="../support/dashboard.html">🧑‍💼 Support Staff Portal</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="../auth/login.html">Login</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container-fluid page-content px-4">
+  <div class="row g-4">
+    <aside class="col-lg-3 col-xl-2">
+      <div class="sidebar-card">
+        <div class="sidebar-header">👨‍👩‍👧 Parent Tools</div>
+        <ul class="nav flex-column p-2">
+          <li class="nav-item"><a class="nav-link active" href="dashboard.html"><span class="link-icon">🏠</span> Dashboard</a></li>
+          <li class="nav-item"><a class="nav-link" href="child-performance.html"><span class="link-icon">📊</span> Performance</a></li>
+          <li class="nav-item"><a class="nav-link" href="attendance.html"><span class="link-icon">📅</span> Attendance</a></li>
+          <li class="nav-item"><a class="nav-link" href="fees.html"><span class="link-icon">💰</span> School Fees</a></li>
+        </ul>
+      </div>
+    </aside>
+    <main class="col-lg-9 col-xl-10">
+      <div class="page-header mb-4">
+        <h1>Parent Dashboard</h1>
+        <p>Monitor your child's academic progress, attendance and fee status</p>
+        <span class="page-icon">👨‍👩‍👧</span>
+      </div>
+
+      <div class="card-custom p-3 mb-4 d-flex align-items-center gap-3 flex-wrap">
+        <div style="width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,#1a8080,#0d5555);display:flex;align-items:center;justify-content:center;font-size:1.4rem;flex-shrink:0;">👩‍👦</div>
+        <div class="flex-grow-1">
+          <div style="font-family:var(--font-display);font-size:1rem;color:var(--green-deep);font-weight:700;">Mrs. Nakigozi Patricia</div>
+          <div style="font-size:.82rem;color:var(--text-muted);">Parent of: <strong>Nakato Sarah Aisha</strong> &nbsp;·&nbsp; Senior 4 West &nbsp;·&nbsp; Reg: ASU/2023/0412</div>
+        </div>
+        <span class="badge-asura badge-green">Verified Parent</span>
+      </div>
+
+      <div class="row g-3 mb-4">
+        <div class="col-6 col-lg-3"><div class="stat-card green"><div class="stat-icon">📊</div><div><div class="stat-value">72%</div><div class="stat-label">Child's Average</div></div></div></div>
+        <div class="col-6 col-lg-3"><div class="stat-card gold"><div class="stat-icon">📅</div><div><div class="stat-value">96%</div><div class="stat-label">Attendance</div></div></div></div>
+        <div class="col-6 col-lg-3"><div class="stat-card teal"><div class="stat-icon">💰</div><div><div class="stat-value">Paid</div><div class="stat-label">Term II Fees</div></div></div></div>
+        <div class="col-6 col-lg-3"><div class="stat-card indigo"><div class="stat-icon">🏆</div><div><div class="stat-value">5th</div><div class="stat-label">Class Position</div></div></div></div>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="card-custom p-4 h-100">
+            <h5 class="mb-3">📊 Academic Performance</h5>
+            <table class="table-asura">
+              <thead><tr><th>Subject</th><th>Score</th><th>Grade</th></tr></thead>
+              <tbody>
+                <tr><td>Mathematics</td><td>78/100</td><td><span class="badge-asura badge-green">B</span></td></tr>
+                <tr><td>English Language</td><td>82/100</td><td><span class="badge-asura badge-green">A</span></td></tr>
+                <tr><td>Biology</td><td>71/100</td><td><span class="badge-asura badge-blue">B</span></td></tr>
+                <tr><td>Chemistry</td><td>65/100</td><td><span class="badge-asura badge-blue">C</span></td></tr>
+              </tbody>
+            </table>
+            <a href="child-performance.html" class="btn btn-outline-primary btn-sm mt-3">Full Report Card →</a>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card-custom p-4 h-100">
+            <h5 class="mb-3">💰 Fee Status — Term II 2026</h5>
+            <div class="info-box green mb-3"><span>✅</span><span>Term II fees fully paid on 12 Feb 2026.</span></div>
+            <table class="table-asura">
+              <thead><tr><th>Item</th><th>Amount</th><th>Status</th></tr></thead>
+              <tbody>
+                <tr><td>Tuition</td><td>UGX 650,000</td><td><span class="badge-asura badge-green">Paid</span></td></tr>
+                <tr><td>Boarding</td><td>UGX 420,000</td><td><span class="badge-asura badge-green">Paid</span></td></tr>
+                <tr><td>Activity Fee</td><td>UGX 50,000</td><td><span class="badge-asura badge-green">Paid</span></td></tr>
+                <tr><td><strong>Total</strong></td><td><strong>UGX 1,120,000</strong></td><td><span class="badge-asura badge-green">Cleared</span></td></tr>
+              </tbody>
+            </table>
+            <a href="fees.html" class="btn btn-outline-primary btn-sm mt-3">Payment History →</a>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+
+<footer><div class="container"><div class="footer-bottom">© 2026 <span>ASURA Academy</span> — School Management System. Kampala, Uganda.</div></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../../assets/js/scripts.js"></script>
+</body></html>

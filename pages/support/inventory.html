@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Support Inventory | ASURA Academy</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark">
+  <div class="container-fluid px-4">
+    <a class="navbar-brand" href="../../">ASURA Academy</a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="mainNavbar">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center gap-1">
+        <li class="nav-item"><a class="nav-link" href="../../">Home</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Portals</a>
+          <ul class="dropdown-menu dropdown-menu-end">
+            <li><a class="dropdown-item" href="../admin/dashboard.html">🛡️ Admin Portal</a></li>
+            <li><a class="dropdown-item" href="../teacher/dashboard.html">📚 Teacher Portal</a></li>
+            <li><a class="dropdown-item" href="../parent/dashboard.html">👨‍👩‍👧 Parent Portal</a></li>
+            <li><a class="dropdown-item" href="../student/dashboard.html">🎓 Student Portal</a></li>
+            <li><a class="dropdown-item" href="../librarian/dashboard.html">📖 Librarian Portal</a></li>
+            <li><a class="dropdown-item active" href="dashboard.html">🧑‍💼 Support Staff Portal</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="../auth/login.html">Login</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container-fluid page-content px-4">
+  <div class="row g-4">
+    <aside class="col-lg-3 col-xl-2">
+      <div class="sidebar-card">
+        <div class="sidebar-header">🧑‍💼 Support Staff</div>
+        <ul class="nav flex-column p-2">
+          <li class="nav-item"><a class="nav-link" href="dashboard.html"><span class="link-icon">🏠</span> Dashboard</a></li>
+          <li class="nav-item"><a class="nav-link" href="departments.html"><span class="link-icon">🏢</span> Departments</a></li>
+          <li class="nav-item"><a class="nav-link" href="assignments.html"><span class="link-icon">📝</span> Assignments</a></li>
+          <li class="nav-item"><a class="nav-link" href="requests.html"><span class="link-icon">📬</span> Work Requests</a></li>
+          <li class="nav-item"><a class="nav-link" href="payroll.html"><span class="link-icon">💰</span> Payroll</a></li>
+          <li class="nav-item"><a class="nav-link active" href="inventory.html"><span class="link-icon">📦</span> Inventory</a></li>
+          <li class="nav-item"><a class="nav-link" href="activities.html"><span class="link-icon">⚽</span> Co-Curricular</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <main class="col-lg-9 col-xl-10">
+      <div class="page-header mb-4">
+        <h1>Support Inventory</h1>
+        <p>Track tools, equipment, cleaning supplies and operational materials used by support departments.</p>
+        <span class="page-icon">📦</span>
+      </div>
+
+      <!-- Stats -->
+      <div class="row g-3 mb-4">
+        <div class="col-6 col-lg-3">
+          <div class="stat-card green">
+            <div class="stat-icon">📦</div>
+            <div><div class="stat-value">342</div><div class="stat-label">Total Items</div></div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="stat-card gold">
+            <div class="stat-icon">🔧</div>
+            <div><div class="stat-value">89</div><div class="stat-label">Tools & Equipment</div></div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="stat-card teal">
+            <div class="stat-icon">🧴</div>
+            <div><div class="stat-value">127</div><div class="stat-label">Consumables</div></div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="stat-card indigo">
+            <div class="stat-icon">⚠️</div>
+            <div><div class="stat-value">14</div><div class="stat-label">Low Stock Alerts</div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Inventory Table -->
+      <div class="card-custom p-4 mb-4">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+          <h5 class="mb-0">Current Inventory — Support Stores</h5>
+          <div class="d-flex gap-2">
+            <button class="btn btn-primary btn-sm">+ Add Item</button>
+            <button class="btn btn-outline-light btn-sm">Export</button>
+          </div>
+        </div>
+        <div class="table-responsive">
+          <table class="table table-dark table-hover align-middle mb-0" style="--bs-table-bg: transparent; --bs-table-hover-bg: rgba(255,255,255,.06);">
+            <thead style="border-bottom: 1px solid rgba(255,255,255,.15);">
+              <tr>
+                <th>Item Name</th>
+                <th>Category</th>
+                <th>Department</th>
+                <th>Quantity</th>
+                <th>Unit</th>
+                <th>Reorder Level</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody style="color:rgba(255,255,255,.85);">
+              <tr>
+                <td>Brooms (Heavy Duty)</td>
+                <td>Cleaning</td>
+                <td>Sanitation</td>
+                <td>24</td>
+                <td>Pieces</td>
+                <td>10</td>
+                <td><span class="badge bg-success">In Stock</span></td>
+              </tr>
+              <tr>
+                <td>Liquid Detergent (5L)</td>
+                <td>Consumable</td>
+                <td>Sanitation</td>
+                <td>6</td>
+                <td>Containers</td>
+                <td>10</td>
+                <td><span class="badge bg-danger">Low Stock</span></td>
+              </tr>
+              <tr>
+                <td>Angle Grinder</td>
+                <td>Power Tool</td>
+                <td>Maintenance</td>
+                <td>3</td>
+                <td>Units</td>
+                <td>2</td>
+                <td><span class="badge bg-success">In Stock</span></td>
+              </tr>
+              <tr>
+                <td>Fluorescent Tubes (36W)</td>
+                <td>Electrical</td>
+                <td>Maintenance</td>
+                <td>8</td>
+                <td>Boxes (10)</td>
+                <td>5</td>
+                <td><span class="badge bg-success">In Stock</span></td>
+              </tr>
+              <tr>
+                <td>First Aid Kits</td>
+                <td>Medical</td>
+                <td>Student Services</td>
+                <td>4</td>
+                <td>Kits</td>
+                <td>6</td>
+                <td><span class="badge bg-danger">Low Stock</span></td>
+              </tr>
+              <tr>
+                <td>Security Torches</td>
+                <td>Equipment</td>
+                <td>Security</td>
+                <td>18</td>
+                <td>Units</td>
+                <td>10</td>
+                <td><span class="badge bg-success">In Stock</span></td>
+              </tr>
+              <tr>
+                <td>Printer Paper (A4 Reams)</td>
+                <td>Stationery</td>
+                <td>Admissions</td>
+                <td>12</td>
+                <td>Reams</td>
+                <td>20</td>
+                <td><span class="badge bg-warning text-dark">Running Low</span></td>
+              </tr>
+              <tr>
+                <td>Fuel Jerry Cans (20L)</td>
+                <td>Transport</td>
+                <td>Transport</td>
+                <td>5</td>
+                <td>Cans</td>
+                <td>4</td>
+                <td><span class="badge bg-success">In Stock</span></td>
+              </tr>
+              <tr>
+                <td>Extension Cables (10m)</td>
+                <td>Electrical</td>
+                <td>ICT</td>
+                <td>2</td>
+                <td>Rolls</td>
+                <td>5</td>
+                <td><span class="badge bg-danger">Low Stock</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Info blocks -->
+      <div class="row g-3">
+        <div class="col-sm-6 col-lg-4">
+          <div class="info-block">
+            <span class="info-icon">🔄</span>
+            <div>
+              <h6>Stock Replenishment</h6>
+              <p>Items at or below the reorder level are flagged automatically. Raise a supply request via the Work Requests page.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <div class="info-block">
+            <span class="info-icon">🏷️</span>
+            <div>
+              <h6>Item Categories</h6>
+              <p>Cleaning, maintenance tools, electrical, medical, stationery, transport, security equipment and general consumables.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <div class="info-block">
+            <span class="info-icon">📋</span>
+            <div>
+              <h6>Monthly Stocktake</h6>
+              <p>Full inventory audit conducted on the last Monday of each month. Discrepancies reported to the bursar's office.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+
+<footer>
+  <div class="container">
+    <div class="footer-bottom">© 2026 <span>ASURA Academy</span> — School Management System. Kampala, Uganda.</div>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../../assets/js/scripts.js"></script>
+</body>
+</html>

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Dashboard | ASURA Academy</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark">
+  <div class="container-fluid px-4">
+    <a class="navbar-brand" href="../../">ASURA Academy</a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="mainNavbar">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center gap-1">
+        <li class="nav-item"><a class="nav-link" href="../../">Home</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Portals</a>
+          <ul class="dropdown-menu dropdown-menu-end">
+            <li><a class="dropdown-item" href="../admin/dashboard.html">🛡️ Admin Portal</a></li>
+            <li><a class="dropdown-item" href="../teacher/dashboard.html">📚 Teacher Portal</a></li>
+            <li><a class="dropdown-item" href="../parent/dashboard.html">👨‍👩‍👧 Parent Portal</a></li>
+            <li><a class="dropdown-item" href="dashboard.html">🎓 Student Portal</a></li>
+            <li><a class="dropdown-item" href="../librarian/dashboard.html">📖 Librarian Portal</a></li>
+            <li><a class="dropdown-item" href="../support/dashboard.html">🧑‍💼 Support Staff Portal</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="../auth/login.html">Login</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container-fluid page-content px-4">
+  <div class="row g-4">
+    <aside class="col-lg-3 col-xl-2">
+      <div class="sidebar-card">
+        <div class="sidebar-header">🎓 Student Tools</div>
+        <ul class="nav flex-column p-2">
+          <li class="nav-item"><a class="nav-link active" href="dashboard.html"><span class="link-icon">🏠</span> Dashboard</a></li>
+          <li class="nav-item"><a class="nav-link" href="results.html"><span class="link-icon">📊</span> My Results</a></li>
+          <li class="nav-item"><a class="nav-link" href="timetable.html"><span class="link-icon">🗓️</span> Timetable</a></li>
+          <li class="nav-item"><a class="nav-link" href="attendance.html"><span class="link-icon">📅</span> Attendance</a></li>
+        </ul>
+      </div>
+    </aside>
+    <main class="col-lg-9 col-xl-10">
+      <div class="page-header mb-4">
+        <h1>Student Dashboard</h1>
+        <p>Welcome back — view your results, timetable, and attendance records</p>
+        <span class="page-icon">🎓</span>
+      </div>
+
+      <!-- Student info bar -->
+      <div class="card-custom p-3 mb-4 d-flex align-items-center gap-3 flex-wrap">
+        <div style="width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,var(--green-mid),var(--green-deep));display:flex;align-items:center;justify-content:center;font-size:1.4rem;flex-shrink:0;">🎓</div>
+        <div class="flex-grow-1">
+          <div style="font-family:var(--font-display);font-size:1rem;color:var(--green-deep);font-weight:700;">Nakato Sarah Aisha</div>
+          <div style="font-size:.82rem;color:var(--text-muted);">Senior 4 West &nbsp;·&nbsp; Reg. No: ASU/2023/0412 &nbsp;·&nbsp; Term II, 2026</div>
+        </div>
+        <span class="badge-asura badge-green">Active</span>
+      </div>
+
+      <div class="row g-3 mb-4">
+        <div class="col-6 col-lg-3">
+          <div class="stat-card green"><div class="stat-icon">📊</div><div><div class="stat-value">72%</div><div class="stat-label">Average Mark</div></div></div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="stat-card gold"><div class="stat-icon">📅</div><div><div class="stat-value">96%</div><div class="stat-label">Attendance</div></div></div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="stat-card teal"><div class="stat-icon">📚</div><div><div class="stat-value">8</div><div class="stat-label">Subjects</div></div></div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="stat-card indigo"><div class="stat-icon">🏆</div><div><div class="stat-value">5th</div><div class="stat-label">Class Position</div></div></div>
+        </div>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="card-custom p-4 h-100">
+            <h5 class="mb-3">📊 Recent Results — Term I 2026</h5>
+            <table class="table-asura">
+              <thead><tr><th>Subject</th><th>Marks</th><th>Grade</th></tr></thead>
+              <tbody>
+                <tr><td>Mathematics</td><td>78/100</td><td><span class="badge-asura badge-green">B</span></td></tr>
+                <tr><td>English Language</td><td>82/100</td><td><span class="badge-asura badge-green">A</span></td></tr>
+                <tr><td>Biology</td><td>71/100</td><td><span class="badge-asura badge-blue">B</span></td></tr>
+                <tr><td>Chemistry</td><td>65/100</td><td><span class="badge-asura badge-blue">C</span></td></tr>
+                <tr><td>Physics</td><td>68/100</td><td><span class="badge-asura badge-blue">C</span></td></tr>
+              </tbody>
+            </table>
+            <a href="results.html" class="btn btn-outline-primary btn-sm mt-3">View Full Results →</a>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card-custom p-4 h-100">
+            <h5 class="mb-3">🗓️ Today's Timetable</h5>
+            <div class="list-group list-group-flush">
+              <div class="list-group-item d-flex justify-content-between align-items-center">
+                <span>📐 Mathematics</span><span style="font-size:.8rem;color:var(--text-muted);">7:30 – 8:30 AM</span>
+              </div>
+              <div class="list-group-item d-flex justify-content-between align-items-center" style="background:var(--green-pale);">
+                <span>🔬 Chemistry</span><span style="font-size:.8rem;color:var(--text-muted);">8:30 – 9:30 AM</span>
+              </div>
+              <div class="list-group-item d-flex justify-content-between align-items-center">
+                <span>📖 English</span><span style="font-size:.8rem;color:var(--text-muted);">10:00 – 11:00 AM</span>
+              </div>
+              <div class="list-group-item d-flex justify-content-between align-items-center">
+                <span>🧬 Biology</span><span style="font-size:.8rem;color:var(--text-muted);">11:00 – 12:00 PM</span>
+              </div>
+              <div class="list-group-item d-flex justify-content-between align-items-center">
+                <span>⚡ Physics</span><span style="font-size:.8rem;color:var(--text-muted);">2:00 – 3:00 PM</span>
+              </div>
+            </div>
+            <a href="timetable.html" class="btn btn-outline-primary btn-sm mt-3">Full Timetable →</a>
+          </div>
+        </div>
+        <div class="col-12">
+          <div class="card-custom p-4">
+            <h5 class="mb-3">📅 Attendance Summary — Term II 2026</h5>
+            <div class="row g-3">
+              <div class="col-md-3 text-center">
+                <div style="font-family:var(--font-display);font-size:2rem;color:var(--green-mid);font-weight:700;">48</div>
+                <div style="font-size:.8rem;color:var(--text-muted);">Days Present</div>
+              </div>
+              <div class="col-md-3 text-center">
+                <div style="font-family:var(--font-display);font-size:2rem;color:#c0392b;font-weight:700;">2</div>
+                <div style="font-size:.8rem;color:var(--text-muted);">Days Absent</div>
+              </div>
+              <div class="col-md-3 text-center">
+                <div style="font-family:var(--font-display);font-size:2rem;color:var(--gold);font-weight:700;">1</div>
+                <div style="font-size:.8rem;color:var(--text-muted);">Late Arrivals</div>
+              </div>
+              <div class="col-md-3 text-center">
+                <div style="font-family:var(--font-display);font-size:2rem;color:var(--green-deep);font-weight:700;">96%</div>
+                <div style="font-size:.8rem;color:var(--text-muted);">Attendance Rate</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+
+<footer>
+  <div class="container"><div class="footer-bottom">© 2026 <span>ASURA Academy</span> — School Management System. Kampala, Uganda.</div></div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../../assets/js/scripts.js"></script>
+</body></html>

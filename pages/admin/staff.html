@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Staff | ASURA Academy</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark">
+  <div class="container-fluid px-4"><a class="navbar-brand" href="../../">ASURA Academy</a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="mainNavbar">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center gap-1">
+        <li class="nav-item"><a class="nav-link" href="../../">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="../auth/login.html">Login</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<div class="container-fluid page-content px-4">
+  <div class="row g-4">
+    <aside class="col-lg-3 col-xl-2">
+      <div class="sidebar-card">
+        <div class="sidebar-header">🛡️ Admin Tools</div>
+        <ul class="nav flex-column p-2">
+          <li class="nav-item"><a class="nav-link" href="dashboard.html"><span class="link-icon">🏠</span> Dashboard</a></li>
+          <li class="nav-item"><a class="nav-link" href="students.html"><span class="link-icon">🎓</span> Students</a></li>
+          <li class="nav-item"><a class="nav-link" href="staff.html"><span class="link-icon">👩‍🏫</span> Staff</a></li>
+          <li class="nav-item"><a class="nav-link" href="subjects.html"><span class="link-icon">📖</span> Subjects</a></li>
+          <li class="nav-item"><a class="nav-link" href="classes.html"><span class="link-icon">🏫</span> Classes</a></li>
+          <li class="nav-item"><a class="nav-link" href="attendance.html"><span class="link-icon">📅</span> Attendance</a></li>
+          <li class="nav-item"><a class="nav-link" href="exams.html"><span class="link-icon">📝</span> Exams</a></li>
+          <li class="nav-item"><a class="nav-link" href="fees.html"><span class="link-icon">💰</span> Fees</a></li>
+          <li class="nav-item"><a class="nav-link" href="reports.html"><span class="link-icon">📊</span> Reports</a></li>
+          <li class="nav-item"><a class="nav-link" href="library.html"><span class="link-icon">📚</span> Library</a></li>
+          <li class="nav-item"><a class="nav-link" href="inventory.html"><span class="link-icon">📦</span> Inventory</a></li>
+        </ul>
+      </div>
+    </aside>
+    <main class="col-lg-9 col-xl-10">
+      <div class="page-header mb-4"><h1>Staff Management</h1><p>Manage teaching and support staff records and assignments</p><span class="page-icon">👩‍🏫</span></div>
+      
+<div class="d-flex gap-2 mb-3 flex-wrap">
+  <input type="text" class="form-control search-input" placeholder="🔍 Search staff...">
+  <button class="btn btn-primary ms-auto">+ Add Staff Member</button>
+</div>
+<div class="card-custom p-4">
+<table class="table-asura">
+<thead><tr><th>Staff ID</th><th>Full Name</th><th>Role</th><th>Subjects</th><th>Status</th></tr></thead>
+<tbody>
+<tr><td>ASU/TCH/0089</td><td>Mr. Okonkwo James</td><td>Teacher</td><td>Maths, Physics</td><td><span class="badge-asura badge-green">Active</span></td></tr>
+<tr><td>ASU/TCH/0045</td><td>Mrs. Nakalembe Rose</td><td>Head of Department</td><td>English, Literature</td><td><span class="badge-asura badge-green">Active</span></td></tr>
+<tr><td>ASU/TCH/0067</td><td>Mr. Ssebunya Paul</td><td>Teacher</td><td>Biology, Chemistry</td><td><span class="badge-asura badge-green">Active</span></td></tr>
+<tr><td>ASU/TCH/0102</td><td>Ms. Adong Irene</td><td>Teacher</td><td>History, CRE</td><td><span class="badge-asura badge-gold">On Leave</span></td></tr>
+<tr><td>ASU/ADM/0012</td><td>Mr. Mutumba Peter</td><td>School Bursar</td><td>—</td><td><span class="badge-asura badge-green">Active</span></td></tr>
+</tbody>
+</table>
+</div>
+    </main>
+  </div>
+</div>
+<footer><div class="container"><div class="footer-bottom">© 2026 <span>ASURA Academy</span> — School Management System. Kampala, Uganda.</div></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../../assets/js/scripts.js"></script>
+</body></html>

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fees | ASURA Academy</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark">
+  <div class="container-fluid px-4">
+    <a class="navbar-brand" href="../../">ASURA Academy</a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="mainNavbar">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center gap-1">
+        <li class="nav-item"><a class="nav-link" href="../../">Home</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Portals</a>
+          <ul class="dropdown-menu dropdown-menu-end">
+            <li><a class="dropdown-item" href="../admin/dashboard.html">🛡️ Admin</a></li>
+            <li><a class="dropdown-item" href="../teacher/dashboard.html">📚 Teacher</a></li>
+            <li><a class="dropdown-item" href="dashboard.html">👨‍👩‍👧 Parent</a></li>
+            <li><a class="dropdown-item" href="../student/dashboard.html">🎓 Student</a></li>
+            <li><a class="dropdown-item" href="../librarian/dashboard.html">📖 Librarian</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="../auth/login.html">Login</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<div class="container-fluid page-content px-4">
+  <div class="row g-4">
+    <aside class="col-lg-3 col-xl-2">
+      <div class="sidebar-card">
+        <div class="sidebar-header">👨‍👩‍👧 Parent Portal</div>
+        <ul class="nav flex-column p-2">
+          <li class="nav-item"><a class="nav-link" href="dashboard.html"><span class="link-icon">🏠</span> Dashboard</a></li>
+          <li class="nav-item"><a class="nav-link" href="child-performance.html"><span class="link-icon">📊</span> Child Performance</a></li>
+          <li class="nav-item"><a class="nav-link active" href="fees.html"><span class="link-icon">💰</span> Fees</a></li>
+          <li class="nav-item"><a class="nav-link" href="attendance.html"><span class="link-icon">📅</span> Attendance</a></li>
+        </ul>
+      </div>
+    </aside>
+    <main class="col-lg-9 col-xl-10">
+      <div class="page-header mb-4"><h1>School Fees</h1><p>View your child's fee invoices, payments and outstanding balances — Term II 2026</p><span class="page-icon">💰</span></div>
+
+      <!-- Stats -->
+      <div class="row g-3 mb-4">
+        <div class="col-6 col-lg-3"><div class="stat-card green"><div class="stat-icon">✅</div><div><div class="stat-value">UGX 870K</div><div class="stat-label">Paid</div></div></div></div>
+        <div class="col-6 col-lg-3"><div class="stat-card gold"><div class="stat-icon">⏳</div><div><div class="stat-value">UGX 200K</div><div class="stat-label">Balance</div></div></div></div>
+        <div class="col-6 col-lg-3"><div class="stat-card teal"><div class="stat-icon">💳</div><div><div class="stat-value">2</div><div class="stat-label">Payments</div></div></div></div>
+        <div class="col-6 col-lg-3"><div class="stat-card indigo"><div class="stat-icon">📅</div><div><div class="stat-value">Jul 31</div><div class="stat-label">Deadline</div></div></div></div>
+      </div>
+
+      <!-- Fee Summary Card -->
+      <div class="card-custom p-4 mb-4">
+        <h5 class="mb-3">Fee Summary — Nakato Sarah Aisha · S.4 West</h5>
+        <table class="table-asura">
+          <thead><tr><th>Fee Item</th><th>Amount (UGX)</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr><td>Tuition Fee</td><td>750,000</td><td><span class="badge-asura badge-green">Paid</span></td></tr>
+            <tr><td>Development Levy</td><td>150,000</td><td><span class="badge-asura badge-green">Paid</span></td></tr>
+            <tr><td>Library Fee</td><td>50,000</td><td><span class="badge-asura badge-green">Paid</span></td></tr>
+            <tr><td>Exam Fee</td><td>80,000</td><td><span class="badge-asura badge-green">Paid</span></td></tr>
+            <tr><td>Sports Levy</td><td>40,000</td><td><span class="badge-asura badge-gold">Partial</span></td></tr>
+            <tr><td>Boarding (if applicable)</td><td>—</td><td><span class="badge-asura badge-teal">Day Scholar</span></td></tr>
+            <tr style="font-weight:700;"><td>Outstanding Balance</td><td>200,000</td><td><span class="badge-asura badge-red">Due</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Payment History -->
+      <div class="card-custom p-4 mb-4">
+        <h5 class="mb-3">Payment History</h5>
+        <table class="table-asura">
+          <thead><tr><th>Date</th><th>Amount</th><th>Method</th><th>Reference</th><th>Receipt</th></tr></thead>
+          <tbody>
+            <tr><td>2026-04-02</td><td>UGX 500,000</td><td>Mobile Money (MTN)</td><td>MTN-2026-00281</td><td><button class="btn btn-outline-primary btn-sm" onclick="showToast('Receipt RCT-001 downloaded.')">🧾 Download</button></td></tr>
+            <tr><td>2026-05-14</td><td>UGX 370,000</td><td>Cash</td><td>RCT-2026-00412</td><td><button class="btn btn-outline-primary btn-sm" onclick="showToast('Receipt RCT-412 downloaded.')">🧾 Download</button></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Pay Now CTA -->
+      <div class="card-custom p-4">
+        <h5 class="mb-2">💳 Pay Outstanding Balance</h5>
+        <p style="color:rgba(255,255,255,.8);">You have a remaining balance of <strong>UGX 200,000</strong> due by July 31, 2026.</p>
+        <div class="d-flex gap-2 flex-wrap">
+          <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#payModal">Pay Now via Mobile Money</button>
+          <button class="btn btn-outline-primary" onclick="showToast('Bank details: Equity Bank, A/C: 4001-023-819, ASURA Academy.')">Bank Transfer Details</button>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+
+<!-- Pay Modal -->
+<div class="modal fade" id="payModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">💳 Pay School Fees</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <div class="mb-3"><label class="form-label">Amount (UGX)</label><input type="number" class="form-control" value="200000" placeholder="e.g. 200000"></div>
+        <div class="mb-3"><label class="form-label">Payment Method</label>
+          <select class="form-select"><option>Mobile Money (MTN)</option><option>Mobile Money (Airtel)</option><option>Cash</option><option>Bank Transfer</option></select>
+        </div>
+        <div class="mb-3"><label class="form-label">Phone Number (for MM)</label><input type="tel" class="form-control" placeholder="e.g. 0771234567"></div>
+        <div class="mb-3"><label class="form-label">Payment Date</label><input type="date" class="form-control" value="2026-06-06"></div>
+        <div class="mb-3"><label class="form-label">Notes (optional)</label><textarea class="form-control" rows="2" placeholder="Any additional info..."></textarea></div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-outline-primary" data-bs-dismiss="modal">Cancel</button>
+        <button type="button" class="btn btn-primary" onclick="submitPayment()">✅ Submit Payment</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Toast -->
+<div class="position-fixed bottom-0 end-0 p-3" style="z-index:9999">
+  <div id="feesToast" class="toast align-items-center text-white bg-success border-0">
+    <div class="d-flex">
+      <div class="toast-body" id="feesToastMsg">Done.</div>
+      <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+    </div>
+  </div>
+</div>
+
+<footer><div class="container"><div class="footer-bottom">© 2026 <span>ASURA Academy</span> — School Management System. Kampala, Uganda.</div></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../../assets/js/scripts.js"></script>
+<script>
+function showToast(msg) {
+  document.getElementById('feesToastMsg').textContent = msg;
+  new bootstrap.Toast(document.getElementById('feesToast')).show();
+}
+function submitPayment() {
+  bootstrap.Modal.getInstance(document.getElementById('payModal')).hide();
+  showToast('✅ Payment submitted. A receipt will be issued by the bursar.');
+}
+</script>
+</body></html>

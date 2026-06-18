@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Child Performance | ASURA Academy</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark">
+  <div class="container-fluid px-4">
+    <a class="navbar-brand" href="../../">ASURA Academy</a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="mainNavbar">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center gap-1">
+        <li class="nav-item"><a class="nav-link" href="../../">Home</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Portals</a>
+          <ul class="dropdown-menu dropdown-menu-end">
+            <li><a class="dropdown-item" href="../admin/dashboard.html">🛡️ Admin</a></li>
+            <li><a class="dropdown-item" href="../teacher/dashboard.html">📚 Teacher</a></li>
+            <li><a class="dropdown-item" href="dashboard.html">👨‍👩‍👧 Parent</a></li>
+            <li><a class="dropdown-item" href="../student/dashboard.html">🎓 Student</a></li>
+            <li><a class="dropdown-item" href="../librarian/dashboard.html">📖 Librarian</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="../auth/login.html">Login</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<div class="container-fluid page-content px-4">
+  <div class="row g-4">
+    <aside class="col-lg-3 col-xl-2">
+      <div class="sidebar-card">
+        <div class="sidebar-header">👨‍👩‍👧 Parent Portal</div>
+        <ul class="nav flex-column p-2">
+          <li class="nav-item"><a class="nav-link" href="dashboard.html"><span class="link-icon">🏠</span> Dashboard</a></li>
+          <li class="nav-item"><a class="nav-link active" href="child-performance.html"><span class="link-icon">📊</span> Child Performance</a></li>
+          <li class="nav-item"><a class="nav-link" href="fees.html"><span class="link-icon">💰</span> Fees</a></li>
+          <li class="nav-item"><a class="nav-link" href="attendance.html"><span class="link-icon">📅</span> Attendance</a></li>
+        </ul>
+      </div>
+    </aside>
+    <main class="col-lg-9 col-xl-10">
+      <div class="page-header mb-4"><h1>Child Performance</h1><p>Review your child's grades, reports and academic progress — Term II 2026</p><span class="page-icon">📊</span></div>
+
+      <div class="row g-3 mb-4">
+        <div class="col-6 col-lg-3"><div class="stat-card green"><div class="stat-icon">⭐</div><div><div class="stat-value">76%</div><div class="stat-label">Overall Avg</div></div></div></div>
+        <div class="col-6 col-lg-3"><div class="stat-card gold"><div class="stat-icon">🏆</div><div><div class="stat-value">D2</div><div class="stat-label">Grade</div></div></div></div>
+        <div class="col-6 col-lg-3"><div class="stat-card teal"><div class="stat-icon">📚</div><div><div class="stat-value">8</div><div class="stat-label">Subjects</div></div></div></div>
+        <div class="col-6 col-lg-3"><div class="stat-card indigo"><div class="stat-icon">🎓</div><div><div class="stat-value">S.4 West</div><div class="stat-label">Class</div></div></div></div>
+      </div>
+
+      <div class="card-custom p-4 mb-4">
+        <h5 class="mb-3">Subject Performance — Nakato Sarah Aisha</h5>
+        <table class="table-asura">
+          <thead><tr><th>Subject</th><th>Teacher</th><th>Test 1</th><th>Mid-Term</th><th>Average</th><th>Grade</th><th>Teacher's Remark</th></tr></thead>
+          <tbody>
+            <tr><td>Mathematics</td><td>Mr. Okonkwo</td><td>27/30</td><td>65/70</td><td>92%</td><td><span class="badge-asura badge-green">D1</span></td><td>Outstanding performance</td></tr>
+            <tr><td>Physics</td><td>Mr. Okonkwo</td><td>24/30</td><td>58/70</td><td>82%</td><td><span class="badge-asura badge-green">D1</span></td><td>Excellent understanding</td></tr>
+            <tr><td>Chemistry</td><td>Mr. Ssebunya</td><td>20/30</td><td>48/70</td><td>68%</td><td><span class="badge-asura badge-teal">C3</span></td><td>Good — improve practical work</td></tr>
+            <tr><td>Biology</td><td>Mr. Ssebunya</td><td>22/30</td><td>52/70</td><td>74%</td><td><span class="badge-asura badge-teal">D2</span></td><td>Very good — keep it up</td></tr>
+            <tr><td>English</td><td>Mrs. Nakalembe</td><td>18/30</td><td>44/70</td><td>62%</td><td><span class="badge-asura badge-gold">C4</span></td><td>Needs more reading practice</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="card-custom p-4">
+        <h5 class="mb-3">Teacher Notes</h5>
+        <div class="row g-3">
+          <div class="col-md-6">
+            <div style="background:rgba(255,255,255,.08); border-radius:.85rem; padding:1rem; border:1px solid rgba(255,255,255,.12);">
+              <div class="d-flex align-items-center gap-2 mb-2"><span style="font-size:1.1rem;">📝</span><strong>Class Teacher — Mrs. Nakalembe Rose</strong></div>
+              <p style="color:rgba(255,255,255,.85); margin:0;">Sarah is a diligent student with excellent mathematical ability. She should focus more on English and literary analysis to balance her performance. Very promising overall.</p>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div style="background:rgba(255,255,255,.08); border-radius:.85rem; padding:1rem; border:1px solid rgba(255,255,255,.12);">
+              <div class="d-flex align-items-center gap-2 mb-2"><span style="font-size:1.1rem;">📋</span><strong>Next Steps</strong></div>
+              <ul style="color:rgba(255,255,255,.85); margin:0; padding-left:1.2rem;">
+                <li>Revision scheduled for Weeks 7–8</li>
+                <li>End of Term Exam: July 14–18, 2026</li>
+                <li>Results released: Aug 1, 2026</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+<footer><div class="container"><div class="footer-bottom">© 2026 <span>ASURA Academy</span> — School Management System. Kampala, Uganda.</div></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../../assets/js/scripts.js"></script>
+</body></html>

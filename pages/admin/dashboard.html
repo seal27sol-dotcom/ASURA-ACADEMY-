@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard | ASURA Academy</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark">
+  <div class="container-fluid px-4">
+    <a class="navbar-brand" href="../../">ASURA Academy</a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="mainNavbar">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center gap-1">
+        <li class="nav-item"><a class="nav-link" href="../../">Home</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Portals</a>
+          <ul class="dropdown-menu dropdown-menu-end">
+            <li><a class="dropdown-item" href="dashboard.html">🛡️ Admin Portal</a></li>
+            <li><a class="dropdown-item" href="../teacher/dashboard.html">📚 Teacher Portal</a></li>
+            <li><a class="dropdown-item" href="../parent/dashboard.html">👨‍👩‍👧 Parent Portal</a></li>
+            <li><a class="dropdown-item" href="../student/dashboard.html">🎓 Student Portal</a></li>
+            <li><a class="dropdown-item" href="../librarian/dashboard.html">📖 Librarian Portal</a></li>
+            <li><a class="dropdown-item" href="../support/dashboard.html">🧑‍💼 Support Staff Portal</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="../auth/login.html">Login</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container-fluid page-content px-4">
+  <div class="row g-4">
+
+    <!-- Sidebar -->
+    <aside class="col-lg-3 col-xl-2">
+      <div class="sidebar-card">
+        <div class="sidebar-header">🛡️ Admin Tools</div>
+        <ul class="nav flex-column p-2">
+          <li class="nav-item"><a class="nav-link active" href="dashboard.html"><span class="link-icon">🏠</span> Dashboard</a></li>
+          <li class="nav-item"><a class="nav-link" href="students.html"><span class="link-icon">🎓</span> Students</a></li>
+          <li class="nav-item"><a class="nav-link" href="staff.html"><span class="link-icon">👩‍🏫</span> Staff</a></li>
+          <li class="nav-item"><a class="nav-link" href="subjects.html"><span class="link-icon">📖</span> Subjects</a></li>
+          <li class="nav-item"><a class="nav-link" href="classes.html"><span class="link-icon">🏫</span> Classes</a></li>
+          <li class="nav-item"><a class="nav-link" href="attendance.html"><span class="link-icon">📅</span> Attendance</a></li>
+          <li class="nav-item"><a class="nav-link" href="exams.html"><span class="link-icon">📝</span> Exams</a></li>
+          <li class="nav-item"><a class="nav-link" href="fees.html"><span class="link-icon">💰</span> Fees</a></li>
+          <li class="nav-item"><a class="nav-link" href="reports.html"><span class="link-icon">📊</span> Reports</a></li>
+          <li class="nav-item"><a class="nav-link" href="library.html"><span class="link-icon">📚</span> Library</a></li>
+          <li class="nav-item"><a class="nav-link" href="inventory.html"><span class="link-icon">📦</span> Inventory</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- Main content -->
+    <main class="col-lg-9 col-xl-10">
+      <div class="page-header mb-4">
+        <h1>Admin Dashboard</h1>
+        <p>School overview — students, staff, finance and daily operations</p>
+        <span class="page-icon">🛡️</span>
+      </div>
+
+      <!-- Stat cards -->
+      <div class="row g-3 mb-4">
+        <div class="col-6 col-lg-3">
+          <div class="stat-card green">
+            <div class="stat-icon">🎓</div>
+            <div><div class="stat-value">1,248</div><div class="stat-label">Total Students</div></div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="stat-card gold">
+            <div class="stat-icon">👩‍🏫</div>
+            <div><div class="stat-value">84</div><div class="stat-label">Teaching Staff</div></div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="stat-card teal">
+            <div class="stat-icon">💰</div>
+            <div><div class="stat-value">UGX 48M</div><div class="stat-label">Fees Collected</div></div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="stat-card indigo">
+            <div class="stat-icon">📝</div>
+            <div><div class="stat-value">94%</div><div class="stat-label">Attendance Rate</div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick modules row -->
+      <div class="row g-3 mb-4">
+        <div class="col-md-4">
+          <div class="card-custom p-4 h-100">
+            <div class="d-flex align-items-center gap-2 mb-3">
+              <span style="font-size:1.3rem;">🎓</span>
+              <h5 class="mb-0">Students</h5>
+              <span class="badge-asura badge-green ms-auto">1,248</span>
+            </div>
+            <p>Manage student records, enrolment, class assignments and academic history.</p>
+            <a href="students.html" class="btn btn-outline-primary btn-sm mt-2">Manage Students →</a>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card-custom p-4 h-100">
+            <div class="d-flex align-items-center gap-2 mb-3">
+              <span style="font-size:1.3rem;">👩‍🏫</span>
+              <h5 class="mb-0">Staff</h5>
+              <span class="badge-asura badge-gold ms-auto">84</span>
+            </div>
+            <p>View and manage teaching and support staff, assignments and payroll records.</p>
+            <a href="staff.html" class="btn btn-outline-primary btn-sm mt-2">Manage Staff →</a>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card-custom p-4 h-100">
+            <div class="d-flex align-items-center gap-2 mb-3">
+              <span style="font-size:1.3rem;">💰</span>
+              <h5 class="mb-0">Finance</h5>
+              <span class="badge-asura badge-blue ms-auto">Term II</span>
+            </div>
+            <p>Track fee collections, outstanding balances, receipts and financial reports.</p>
+            <a href="fees.html" class="btn btn-outline-primary btn-sm mt-2">View Finances →</a>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card-custom p-4 h-100">
+            <div class="d-flex align-items-center gap-2 mb-3">
+              <span style="font-size:1.3rem;">📊</span>
+              <h5 class="mb-0">Reports</h5>
+            </div>
+            <p>Generate academic, attendance, finance and administrative reports.</p>
+            <a href="reports.html" class="btn btn-outline-primary btn-sm mt-2">View Reports →</a>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card-custom p-4 h-100">
+            <div class="d-flex align-items-center gap-2 mb-3">
+              <span style="font-size:1.3rem;">📅</span>
+              <h5 class="mb-0">Attendance</h5>
+              <span class="badge-asura badge-green ms-auto">94%</span>
+            </div>
+            <p>Daily attendance tracking for students and staff across all classes.</p>
+            <a href="attendance.html" class="btn btn-outline-primary btn-sm mt-2">View Attendance →</a>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card-custom p-4 h-100">
+            <div class="d-flex align-items-center gap-2 mb-3">
+              <span style="font-size:1.3rem;">📝</span>
+              <h5 class="mb-0">Examinations</h5>
+              <span class="badge-asura badge-gold ms-auto">Term II</span>
+            </div>
+            <p>Manage exam schedules, mark entry, and student performance analysis.</p>
+            <a href="exams.html" class="btn btn-outline-primary btn-sm mt-2">Manage Exams →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Recent activity -->
+      <div class="card-custom p-4">
+        <h5 class="mb-3">Recent Activity</h5>
+        <table class="table-asura">
+          <thead><tr><th>Activity</th><th>User</th><th>Module</th><th>Time</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr><td>New student enrolled</td><td>Admin</td><td>Students</td><td>Today, 9:14 AM</td><td><span class="badge-asura badge-green">Done</span></td></tr>
+            <tr><td>Term II fees recorded</td><td>Finance Officer</td><td>Fees</td><td>Today, 8:50 AM</td><td><span class="badge-asura badge-green">Done</span></td></tr>
+            <tr><td>Exam schedule published</td><td>Academic Reg.</td><td>Exams</td><td>Yesterday</td><td><span class="badge-asura badge-green">Done</span></td></tr>
+            <tr><td>Staff leave approved</td><td>Admin</td><td>HR</td><td>Yesterday</td><td><span class="badge-asura badge-blue">Approved</span></td></tr>
+            <tr><td>Library inventory updated</td><td>Librarian</td><td>Library</td><td>2 days ago</td><td><span class="badge-asura badge-green">Done</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </main>
+
+  </div>
+</div>
+
+<footer>
+  <div class="container">
+    <div class="footer-bottom">© 2026 <span>ASURA Academy</span> — School Management System. Kampala, Uganda.</div>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../../assets/js/scripts.js"></script>
+</body>
+</html>

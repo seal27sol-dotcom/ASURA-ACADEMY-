@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Work Requests | ASURA Academy</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark">
+  <div class="container-fluid px-4">
+    <a class="navbar-brand" href="../../">ASURA Academy</a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="mainNavbar">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center gap-1">
+        <li class="nav-item"><a class="nav-link" href="../../">Home</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Portals</a>
+          <ul class="dropdown-menu dropdown-menu-end">
+            <li><a class="dropdown-item" href="../admin/dashboard.html">🛡️ Admin Portal</a></li>
+            <li><a class="dropdown-item" href="../teacher/dashboard.html">📚 Teacher Portal</a></li>
+            <li><a class="dropdown-item" href="../parent/dashboard.html">👨‍👩‍👧 Parent Portal</a></li>
+            <li><a class="dropdown-item" href="../student/dashboard.html">🎓 Student Portal</a></li>
+            <li><a class="dropdown-item" href="../librarian/dashboard.html">📖 Librarian Portal</a></li>
+            <li><a class="dropdown-item active" href="dashboard.html">🧑‍💼 Support Staff Portal</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="../auth/login.html">Login</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container-fluid page-content px-4">
+  <div class="row g-4">
+    <aside class="col-lg-3 col-xl-2">
+      <div class="sidebar-card">
+        <div class="sidebar-header">🧑‍💼 Support Staff</div>
+        <ul class="nav flex-column p-2">
+          <li class="nav-item"><a class="nav-link" href="dashboard.html"><span class="link-icon">🏠</span> Dashboard</a></li>
+          <li class="nav-item"><a class="nav-link" href="departments.html"><span class="link-icon">🏢</span> Departments</a></li>
+          <li class="nav-item"><a class="nav-link" href="assignments.html"><span class="link-icon">📝</span> Assignments</a></li>
+          <li class="nav-item"><a class="nav-link active" href="requests.html"><span class="link-icon">📬</span> Work Requests</a></li>
+          <li class="nav-item"><a class="nav-link" href="payroll.html"><span class="link-icon">💰</span> Payroll</a></li>
+          <li class="nav-item"><a class="nav-link" href="inventory.html"><span class="link-icon">📦</span> Inventory</a></li>
+          <li class="nav-item"><a class="nav-link" href="activities.html"><span class="link-icon">⚽</span> Co-Curricular</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <main class="col-lg-9 col-xl-10">
+      <div class="page-header mb-4">
+        <h1>Work Requests</h1>
+        <p>Track, review, and act on maintenance, supply, and facility requests submitted by departments and staff.</p>
+        <span class="page-icon">📬</span>
+      </div>
+
+      <!-- Stats -->
+      <div class="row g-3 mb-4">
+        <div class="col-6 col-lg-3">
+          <div class="stat-card gold">
+            <div class="stat-icon">📬</div>
+            <div><div class="stat-value">24</div><div class="stat-label">New Requests</div></div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="stat-card teal">
+            <div class="stat-icon">🔧</div>
+            <div><div class="stat-value">11</div><div class="stat-label">In Progress</div></div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="stat-card green">
+            <div class="stat-icon">✅</div>
+            <div><div class="stat-value">57</div><div class="stat-label">Resolved This Week</div></div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="stat-card indigo">
+            <div class="stat-icon">🚨</div>
+            <div><div class="stat-value">3</div><div class="stat-label">Urgent / Escalated</div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Request Table -->
+      <div class="card-custom p-4 mb-4">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+          <h5 class="mb-0">Open Work Requests</h5>
+          <button class="btn btn-primary btn-sm">+ New Request</button>
+        </div>
+        <div class="table-responsive">
+          <table class="table table-dark table-hover align-middle mb-0" style="--bs-table-bg: transparent; --bs-table-hover-bg: rgba(255,255,255,.06);">
+            <thead style="border-bottom: 1px solid rgba(255,255,255,.15);">
+              <tr>
+                <th>#</th>
+                <th>Request Title</th>
+                <th>Requested By</th>
+                <th>Department</th>
+                <th>Category</th>
+                <th>Priority</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody style="color:rgba(255,255,255,.85);">
+              <tr>
+                <td>WR-041</td>
+                <td>Broken window — Block C, Room 12</td>
+                <td>Mr. Ochieng</td>
+                <td>Maintenance</td>
+                <td>Repairs</td>
+                <td><span class="badge bg-danger">Urgent</span></td>
+                <td><span class="badge bg-warning text-dark">In Progress</span></td>
+              </tr>
+              <tr>
+                <td>WR-042</td>
+                <td>Projector bulb replacement — Lab 2</td>
+                <td>Ms. Nabwire</td>
+                <td>ICT</td>
+                <td>Equipment</td>
+                <td><span class="badge bg-warning text-dark">Medium</span></td>
+                <td><span class="badge bg-secondary">Pending</span></td>
+              </tr>
+              <tr>
+                <td>WR-043</td>
+                <td>Extra chairs for Assembly Hall</td>
+                <td>Matron Nalwoga</td>
+                <td>Student Services</td>
+                <td>Supplies</td>
+                <td><span class="badge bg-info text-dark">Low</span></td>
+                <td><span class="badge bg-secondary">Pending</span></td>
+              </tr>
+              <tr>
+                <td>WR-044</td>
+                <td>Leaking pipe — Boys' Dormitory</td>
+                <td>Mr. Kizza</td>
+                <td>Maintenance</td>
+                <td>Plumbing</td>
+                <td><span class="badge bg-danger">Urgent</span></td>
+                <td><span class="badge bg-warning text-dark">In Progress</span></td>
+              </tr>
+              <tr>
+                <td>WR-045</td>
+                <td>Fence repair — Southern boundary</td>
+                <td>Security Head</td>
+                <td>Security</td>
+                <td>Facilities</td>
+                <td><span class="badge bg-danger">Urgent</span></td>
+                <td><span class="badge bg-secondary">Pending</span></td>
+              </tr>
+              <tr>
+                <td>WR-046</td>
+                <td>Restock cleaning supplies — Blocks A & B</td>
+                <td>Akullo Janet</td>
+                <td>Sanitation</td>
+                <td>Supplies</td>
+                <td><span class="badge bg-info text-dark">Low</span></td>
+                <td><span class="badge bg-secondary">Pending</span></td>
+              </tr>
+              <tr>
+                <td>WR-047</td>
+                <td>Bus tyre replacement — Bus 002</td>
+                <td>Mugisha Peter</td>
+                <td>Transport</td>
+                <td>Vehicle</td>
+                <td><span class="badge bg-warning text-dark">Medium</span></td>
+                <td><span class="badge bg-success">Resolved</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Summary Info Blocks -->
+      <div class="row g-3">
+        <div class="col-sm-6 col-lg-4">
+          <div class="info-block">
+            <span class="info-icon">🔧</span>
+            <div>
+              <h6>Maintenance Requests</h6>
+              <p>Plumbing, electrical, structural, and general repairs across all school blocks and facilities.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <div class="info-block">
+            <span class="info-icon">📦</span>
+            <div>
+              <h6>Supply Requests</h6>
+              <p>Requisitions for office materials, cleaning products, kitchen supplies and classroom equipment.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <div class="info-block">
+            <span class="info-icon">🚗</span>
+            <div>
+              <h6>Transport Requests</h6>
+              <p>Vehicle servicing, fuel requests, and school trip transport logistics submitted by departments.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+
+<footer>
+  <div class="container">
+    <div class="footer-bottom">© 2026 <span>ASURA Academy</span> — School Management System. Kampala, Uganda.</div>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../../assets/js/scripts.js"></script>
+</body>
+</html>

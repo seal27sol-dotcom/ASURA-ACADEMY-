@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Results | ASURA Academy</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark">
+  <div class="container-fluid px-4">
+    <a class="navbar-brand" href="../../">ASURA Academy</a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="mainNavbar">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center gap-1">
+        <li class="nav-item"><a class="nav-link" href="../../">Home</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Portals</a>
+          <ul class="dropdown-menu dropdown-menu-end">
+            <li><a class="dropdown-item" href="../admin/dashboard.html">🛡️ Admin</a></li>
+            <li><a class="dropdown-item" href="../teacher/dashboard.html">📚 Teacher</a></li>
+            <li><a class="dropdown-item" href="../parent/dashboard.html">👨‍👩‍👧 Parent</a></li>
+            <li><a class="dropdown-item" href="dashboard.html">🎓 Student</a></li>
+            <li><a class="dropdown-item" href="../librarian/dashboard.html">📖 Librarian</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="../auth/login.html">Login</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<div class="container-fluid page-content px-4">
+  <div class="row g-4">
+    <aside class="col-lg-3 col-xl-2">
+      <div class="sidebar-card">
+        <div class="sidebar-header">🎓 Student Portal</div>
+        <ul class="nav flex-column p-2">
+          <li class="nav-item"><a class="nav-link" href="dashboard.html"><span class="link-icon">🏠</span> Dashboard</a></li>
+          <li class="nav-item"><a class="nav-link active" href="results.html"><span class="link-icon">📊</span> My Results</a></li>
+          <li class="nav-item"><a class="nav-link" href="timetable.html"><span class="link-icon">🗓️</span> Timetable</a></li>
+          <li class="nav-item"><a class="nav-link" href="attendance.html"><span class="link-icon">📅</span> Attendance</a></li>
+        </ul>
+      </div>
+    </aside>
+    <main class="col-lg-9 col-xl-10">
+      <div class="page-header mb-4"><h1>My Results</h1><p>View your academic results and performance across subjects — Term II 2026</p><span class="page-icon">📊</span></div>
+
+      <div class="row g-3 mb-4">
+        <div class="col-6 col-lg-3"><div class="stat-card green"><div class="stat-icon">⭐</div><div><div class="stat-value">76%</div><div class="stat-label">Overall Avg</div></div></div></div>
+        <div class="col-6 col-lg-3"><div class="stat-card gold"><div class="stat-icon">🏆</div><div><div class="stat-value">D2</div><div class="stat-label">Grade</div></div></div></div>
+        <div class="col-6 col-lg-3"><div class="stat-card teal"><div class="stat-icon">📚</div><div><div class="stat-value">8</div><div class="stat-label">Subjects</div></div></div></div>
+        <div class="col-6 col-lg-3"><div class="stat-card indigo"><div class="stat-icon">🎓</div><div><div class="stat-value">S.4 West</div><div class="stat-label">Class</div></div></div></div>
+      </div>
+
+      <div class="card-custom p-4 mb-4">
+        <div class="d-flex align-items-center justify-content-between mb-3 flex-wrap gap-2">
+          <h5 class="mb-0">Term Results — Nakato Sarah Aisha</h5>
+          <select class="form-select" style="width:auto; background:rgba(255,255,255,.92); color:#1a2e1a;">
+            <option>Term II 2026</option><option>Term I 2026</option><option>Term III 2025</option>
+          </select>
+        </div>
+        <table class="table-asura">
+          <thead><tr><th>Subject</th><th>Test 1 /30</th><th>Mid-Term /70</th><th>Total /100</th><th>Grade</th><th>Position</th></tr></thead>
+          <tbody>
+            <tr><td>Mathematics</td><td>27</td><td>65</td><td><strong>92</strong></td><td><span class="badge-asura badge-green">D1</span></td><td>2nd / 32</td></tr>
+            <tr><td>Physics</td><td>24</td><td>58</td><td><strong>82</strong></td><td><span class="badge-asura badge-green">D1</span></td><td>4th / 32</td></tr>
+            <tr><td>Chemistry</td><td>20</td><td>48</td><td><strong>68</strong></td><td><span class="badge-asura badge-teal">C3</span></td><td>8th / 32</td></tr>
+            <tr><td>Biology</td><td>22</td><td>52</td><td><strong>74</strong></td><td><span class="badge-asura badge-teal">D2</span></td><td>5th / 32</td></tr>
+            <tr><td>English</td><td>18</td><td>44</td><td><strong>62</strong></td><td><span class="badge-asura badge-gold">C4</span></td><td>14th / 32</td></tr>
+            <tr><td>Geography</td><td>21</td><td>50</td><td><strong>71</strong></td><td><span class="badge-asura badge-teal">D2</span></td><td>6th / 32</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="card-custom p-4">
+        <h5 class="mb-3">Performance Trend</h5>
+        <div class="row g-3">
+          <div class="col-md-4">
+            <div style="background:rgba(255,255,255,.08); border-radius:.85rem; padding:1rem; border:1px solid rgba(255,255,255,.12); text-align:center;">
+              <div style="font-size:2rem;">📈</div>
+              <div style="color:rgba(255,255,255,.9); font-weight:700; font-size:1.2rem;">+4%</div>
+              <div style="color:rgba(255,255,255,.65); font-size:.85rem;">vs Term I average</div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div style="background:rgba(255,255,255,.08); border-radius:.85rem; padding:1rem; border:1px solid rgba(255,255,255,.12); text-align:center;">
+              <div style="font-size:2rem;">🏅</div>
+              <div style="color:rgba(255,255,255,.9); font-weight:700; font-size:1.2rem;">3rd / 32</div>
+              <div style="color:rgba(255,255,255,.65); font-size:.85rem;">Overall class position</div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div style="background:rgba(255,255,255,.08); border-radius:.85rem; padding:1rem; border:1px solid rgba(255,255,255,.12); text-align:center;">
+              <div style="font-size:2rem;">🎯</div>
+              <div style="color:rgba(255,255,255,.9); font-weight:700; font-size:1.2rem;">End of Term</div>
+              <div style="color:rgba(255,255,255,.65); font-size:.85rem;">July 14–18, 2026</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+<footer><div class="container"><div class="footer-bottom">© 2026 <span>ASURA Academy</span> — School Management System. Kampala, Uganda.</div></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../../assets/js/scripts.js"></script>
+</body></html>

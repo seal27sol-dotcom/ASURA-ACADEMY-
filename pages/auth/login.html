@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In | ASURA Academy</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark">
+  <div class="container-fluid px-4">
+    <a class="navbar-brand" href="../../">ASURA Academy</a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="mainNavbar">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center gap-1">
+        <li class="nav-item"><a class="nav-link" href="../../">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="../about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="../admissions.html">Admissions</a></li>
+        <li class="nav-item"><a class="nav-link" href="../news.html">News</a></li>
+        <li class="nav-item"><a class="nav-link" href="../contact.html">Contact</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Portals</a>
+          <ul class="dropdown-menu dropdown-menu-end">
+            <li><a class="dropdown-item" href="../admin/dashboard.html">🛡️ Admin Portal</a></li>
+            <li><a class="dropdown-item" href="../teacher/dashboard.html">📚 Teacher Portal</a></li>
+            <li><a class="dropdown-item" href="../parent/dashboard.html">👨‍👩‍👧 Parent Portal</a></li>
+            <li><a class="dropdown-item" href="../student/dashboard.html">🎓 Student Portal</a></li>
+            <li><a class="dropdown-item" href="../librarian/dashboard.html">📖 Librarian Portal</a></li>
+            <li><a class="dropdown-item" href="../support/dashboard.html">🧑‍💼 Support Staff Portal</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link active" href="login.html">Login</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<div class="login-wrapper py-5">
+  <div class="container">
+    <div class="login-container">
+
+      <div class="login-panel-brand">
+        <div class="brand-dots">
+          <span class="dot dot-1"></span>
+          <span class="dot dot-2"></span>
+          <span class="dot dot-3"></span>
+          <span class="dot dot-4"></span>
+        </div>
+
+        <div>
+          <div class="login-brand-logo" style="text-align:center;">🏫</div>
+          <h2 class="login-brand-title" style="text-align:center;">ASURA Academy</h2>
+          <p class="login-brand-subtitle" style="text-align:center;">login portal</p>
+        </div>
+
+        <ul class="login-feature-list">
+          <li><span class="lf-icon">✓</span> Role-aware sign in experience</li>
+          <li><span class="lf-icon">✓</span> Fast access to dashboards and reports</li>
+          <li><span class="lf-icon">✓</span> School-managed accounts only</li>
+        </ul>
+
+        <div class="login-brand-footer">
+          Need an account? Request access through <a href="../admissions.html">Admissions</a> or <a href="../contact.html">Contact</a>.
+        </div>
+      </div>
+
+      <div class="login-panel-form">
+        <div class="login-form-header">
+          <h2>Welcome back</h2>
+        </div>
+
+        <!-- Error / info message area -->
+        <div id="loginAlert" style="display:none;border-radius:6px;padding:.6rem .9rem;margin-bottom:1rem;font-size:.85rem;"></div>
+
+        <div class="login-field-group">
+          <label class="form-label" for="email">Email Address</label>
+          <input type="email" class="form-control" id="email" placeholder="e.g. admin@asura.test" autocomplete="off">
+        </div>
+
+        <div class="login-field-group">
+          <label class="form-label" for="password">Password</label>
+          <input type="password" class="form-control" id="password" placeholder="Enter your password" autocomplete="off">
+        </div>
+
+        <button type="button" class="btn-login mb-3" id="loginBtn" onclick="doLogin()">
+          Sign In →
+        </button>
+
+        <div class="d-flex justify-content-between align-items-center">
+          <a href="#" class="login-forgot">Forgot your password?</a>
+          <a href="../contact.html" class="login-signup-link">Need access?</a>
+        </div>
+
+        <!-- Dev hint: shown only in local/dev environments -->
+        <div id="devHint" style="display:none;margin-top:1.2rem;padding:.7rem .9rem;background:rgba(200,168,75,.08);border:1px solid rgba(200,168,75,.25);border-radius:6px;font-size:.78rem;color:#a89050;">
+          <strong>Dev credentials:</strong> admin@asura.test &nbsp;/&nbsp; password: <em>check SQL seed</em>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="container">
+    <div class="footer-bottom">© 2026 <span>ASURA Academy</span> — School Management System. Kampala, Uganda.</div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../../assets/js/scripts.js"></script>
+<script src="../../assets/js/api.js"></script>
+<script>
+// ---------------------------------------------------------------------------
+// Login page logic — wired to AsuraAuth via api.js
+// ---------------------------------------------------------------------------
+
+const loginBtn  = document.getElementById('loginBtn');
+const alertBox  = document.getElementById('loginAlert');
+const connBanner = document.getElementById('connBanner');
+
+function showAlert(msg, type = 'danger') {
+  alertBox.style.display = 'block';
+  alertBox.style.background = type === 'danger' ? 'rgba(220,53,69,.12)' : 'rgba(25,135,84,.12)';
+  alertBox.style.border     = type === 'danger' ? '1px solid rgba(220,53,69,.3)' : '1px solid rgba(25,135,84,.3)';
+  alertBox.style.color      = type === 'danger' ? '#dc3545' : '#198754';
+  alertBox.textContent = msg;
+}
+
+function hideAlert() {
+  alertBox.style.display = 'none';
+}
+
+function setLoading(on) {
+  loginBtn.disabled = on;
+  loginBtn.textContent = on ? 'Signing in…' : 'Sign In →';
+}
+
+// Connectivity check on page load
+(async () => {
+  const ping = await asuraPing();
+  if (ping.ok) {
+    connBanner.style.display = 'block';
+    connBanner.style.background = 'rgba(25,135,84,.1)';
+    connBanner.style.color = '#0f5132';
+    connBanner.style.borderBottom = '1px solid rgba(25,135,84,.2)';
+    connBanner.textContent = '✓ Backend connected — ' + ping.message;
+    // Auto-hide after 4 seconds
+    setTimeout(() => { connBanner.style.display = 'none'; }, 4000);
+  } else {
+    connBanner.style.display = 'block';
+    connBanner.style.background = 'rgba(220,53,69,.1)';
+    connBanner.style.color = '#842029';
+    connBanner.style.borderBottom = '1px solid rgba(220,53,69,.2)';
+    connBanner.textContent = '⚠ Backend unreachable — ' + ping.error
+      + '  |  Start server: cd backend && php -S localhost:8000 public/index.php';
+    // Show dev hint when backend is offline
+    document.getElementById('devHint').style.display = 'block';
+  }
+})();
+
+// Allow Enter key to submit
+document.addEventListener('keydown', e => {
+  if (e.key === 'Enter') doLogin();
+});
+
+async function doLogin() {9
+  hideAlert();
+  const email    = document.getElementById('email').value.trim();
+  const password = document.getElementById('password').value;
+
+  if (!email || !password) {
+    showAlert('Please enter both email and password.');
+    return;
+  }
+
+  setLoading(true);
+  const result = await AsuraAuth.login(email, password);
+  setLoading(false);
+
+  if (!result.ok) {
+    showAlert(result.error || 'Login failed. Please check your credentials.');
+    return;
+  }
+
+  // Determine target dashboard from the role returned by the server
+  const user = AsuraSession.get();
+  const role = (user && user.role) ? user.role : '';
+
+  showAlert('Login successful! Redirecting…', 'success');
+
+  // Build the dashboard URL relative to this page (pages/auth/login.html)
+  const dashMap = {
+    administrator: '../admin/dashboard.html',
+    teacher:       '../teacher/dashboard.html',
+    student:       '../student/dashboard.html',
+    parent:        '../parent/dashboard.html',
+    librarian:     '../librarian/dashboard.html',
+    support:       '../support/dashboard.html',
+  };
+
+  const dest = dashMap[role.toLowerCase()] || '../admin/dashboard.html';
+  setTimeout(() => { window.location.href = dest; }, 800);
+}
+</script>
+</body>
+</html>

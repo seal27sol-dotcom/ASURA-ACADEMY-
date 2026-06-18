@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Attendance | ASURA Academy</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark">
+  <div class="container-fluid px-4">
+    <a class="navbar-brand" href="../../">ASURA Academy</a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="mainNavbar">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center gap-1">
+        <li class="nav-item"><a class="nav-link" href="../../">Home</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Portals</a>
+          <ul class="dropdown-menu dropdown-menu-end">
+            <li><a class="dropdown-item" href="../admin/dashboard.html">🛡️ Admin</a></li>
+            <li><a class="dropdown-item" href="dashboard.html">📚 Teacher</a></li>
+            <li><a class="dropdown-item" href="../parent/dashboard.html">👨‍👩‍👧 Parent</a></li>
+            <li><a class="dropdown-item" href="../student/dashboard.html">🎓 Student</a></li>
+            <li><a class="dropdown-item" href="../librarian/dashboard.html">📖 Librarian</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="../auth/login.html">Login</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<div class="container-fluid page-content px-4">
+  <div class="row g-4">
+    <aside class="col-lg-3 col-xl-2">
+      <div class="sidebar-card">
+        <div class="sidebar-header">📚 Teacher Tools</div>
+        <ul class="nav flex-column p-2">
+          <li class="nav-item"><a class="nav-link" href="dashboard.html"><span class="link-icon">🏠</span> Dashboard</a></li>
+          <li class="nav-item"><a class="nav-link" href="marks-entry.html"><span class="link-icon">📝</span> Marks Entry</a></li>
+          <li class="nav-item"><a class="nav-link active" href="attendance.html"><span class="link-icon">📅</span> Attendance</a></li>
+        </ul>
+      </div>
+    </aside>
+    <main class="col-lg-9 col-xl-10">
+      <div class="page-header mb-4"><h1>Class Attendance</h1><p>Record and manage daily attendance for your assigned classes — Term II 2026</p><span class="page-icon">📅</span></div>
+
+      <!-- Filter / Action bar -->
+      <div class="d-flex gap-2 mb-4 flex-wrap align-items-center">
+        <select class="form-select" style="width:auto; background:rgba(255,255,255,.92); color:#1a2e1a;">
+          <option>Senior 4 West</option><option>Senior 4 East</option><option>Senior 5 Science</option>
+        </select>
+        <input type="date" class="form-control" style="width:auto; background:rgba(255,255,255,.92); color:#1a2e1a;" value="2026-06-06">
+        <button class="btn btn-primary ms-auto" onclick="saveAttendance()">💾 Save Register</button>
+        <button class="btn btn-outline-primary" onclick="exportAttendance()">📥 Export</button>
+      </div>
+
+      <!-- Stats -->
+      <div class="row g-3 mb-4">
+        <div class="col-6 col-lg-3"><div class="stat-card green"><div class="stat-icon">✅</div><div><div class="stat-value">28</div><div class="stat-label">Present</div></div></div></div>
+        <div class="col-6 col-lg-3"><div class="stat-card gold"><div class="stat-icon">❌</div><div><div class="stat-value">3</div><div class="stat-label">Absent</div></div></div></div>
+        <div class="col-6 col-lg-3"><div class="stat-card teal"><div class="stat-icon">⏰</div><div><div class="stat-value">1</div><div class="stat-label">Late</div></div></div></div>
+        <div class="col-6 col-lg-3"><div class="stat-card indigo"><div class="stat-icon">📊</div><div><div class="stat-value">88%</div><div class="stat-label">Rate</div></div></div></div>
+      </div>
+
+      <!-- Daily Register Table -->
+      <div class="card-custom p-4 mb-4">
+        <h5 class="mb-3">Daily Register — Senior 4 West · Saturday, June 6 2026</h5>
+        <table class="table-asura">
+          <thead><tr><th>Reg. No.</th><th>Student Name</th><th>Status</th><th>Note</th></tr></thead>
+          <tbody>
+            <tr>
+              <td>ASU/2023/0412</td><td>Nakato Sarah Aisha</td>
+              <td>
+                <select class="form-select form-select-sm" style="width:auto; background:rgba(255,255,255,.92); color:#1a2e1a;">
+                  <option selected>Present</option><option>Absent</option><option>Late</option><option>Excused</option>
+                </select>
+              </td>
+              <td><input type="text" class="form-control form-control-sm" placeholder="Optional note" style="background:rgba(255,255,255,.92); color:#1a2e1a;"></td>
+            </tr>
+            <tr>
+              <td>ASU/2023/0413</td><td>Ssekandi Brian</td>
+              <td>
+                <select class="form-select form-select-sm" style="width:auto; background:rgba(255,255,255,.92); color:#1a2e1a;">
+                  <option>Present</option><option selected>Absent</option><option>Late</option><option>Excused</option>
+                </select>
+              </td>
+              <td><input type="text" class="form-control form-control-sm" placeholder="Optional note" style="background:rgba(255,255,255,.92); color:#1a2e1a;"></td>
+            </tr>
+            <tr>
+              <td>ASU/2023/0414</td><td>Auma Grace Atim</td>
+              <td>
+                <select class="form-select form-select-sm" style="width:auto; background:rgba(255,255,255,.92); color:#1a2e1a;">
+                  <option selected>Present</option><option>Absent</option><option>Late</option><option>Excused</option>
+                </select>
+              </td>
+              <td><input type="text" class="form-control form-control-sm" placeholder="Optional note" style="background:rgba(255,255,255,.92); color:#1a2e1a;"></td>
+            </tr>
+            <tr>
+              <td>ASU/2023/0415</td><td>Okello Dennis</td>
+              <td>
+                <select class="form-select form-select-sm" style="width:auto; background:rgba(255,255,255,.92); color:#1a2e1a;">
+                  <option>Present</option><option>Absent</option><option selected>Late</option><option>Excused</option>
+                </select>
+              </td>
+              <td><input type="text" class="form-control form-control-sm" value="Arrived 8:35 AM" style="background:rgba(255,255,255,.92); color:#1a2e1a;"></td>
+            </tr>
+            <tr>
+              <td>ASU/2023/0416</td><td>Namutebi Joan</td>
+              <td>
+                <select class="form-select form-select-sm" style="width:auto; background:rgba(255,255,255,.92); color:#1a2e1a;">
+                  <option selected>Present</option><option>Absent</option><option>Late</option><option>Excused</option>
+                </select>
+              </td>
+              <td><input type="text" class="form-control form-control-sm" placeholder="Optional note" style="background:rgba(255,255,255,.92); color:#1a2e1a;"></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Absent Students Summary -->
+      <div class="card-custom p-4">
+        <h5 class="mb-3">Absent Students — Last 7 Days</h5>
+        <table class="table-asura">
+          <thead><tr><th>Student</th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Total Absences</th></tr></thead>
+          <tbody>
+            <tr><td>Ssekandi Brian</td><td><span class="badge-asura badge-red">A</span></td><td><span class="badge-asura badge-green">P</span></td><td><span class="badge-asura badge-green">P</span></td><td><span class="badge-asura badge-red">A</span></td><td><span class="badge-asura badge-green">P</span></td><td>2</td></tr>
+            <tr><td>Waiswa Paul</td><td><span class="badge-asura badge-green">P</span></td><td><span class="badge-asura badge-green">P</span></td><td><span class="badge-asura badge-red">A</span></td><td><span class="badge-asura badge-green">P</span></td><td><span class="badge-asura badge-green">P</span></td><td>1</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </main>
+  </div>
+</div>
+
+<!-- Toast -->
+<div class="position-fixed bottom-0 end-0 p-3" style="z-index:9999">
+  <div id="attToast" class="toast align-items-center text-white bg-success border-0">
+    <div class="d-flex">
+      <div class="toast-body" id="attToastMsg">Attendance saved.</div>
+      <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+    </div>
+  </div>
+</div>
+
+<footer><div class="container"><div class="footer-bottom">© 2026 <span>ASURA Academy</span> — School Management System. Kampala, Uganda.</div></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../../assets/js/scripts.js"></script>
+<script>
+function showToast(msg) {
+  document.getElementById('attToastMsg').textContent = msg;
+  new bootstrap.Toast(document.getElementById('attToast')).show();
+}
+function saveAttendance() { showToast('✅ Attendance register saved for Senior 4 West — June 6, 2026.'); }
+function exportAttendance() {
+  const csv = 'Reg No,Student,Status,Note\nASU/2023/0412,Nakato Sarah Aisha,Present,\nASU/2023/0413,Ssekandi Brian,Absent,\nASU/2023/0414,Auma Grace Atim,Present,\nASU/2023/0415,Okello Dennis,Late,Arrived 8:35 AM\nASU/2023/0416,Namutebi Joan,Present,';
+  const a = document.createElement('a'); a.href='data:text/csv,'+encodeURIComponent(csv);
+  a.download='attendance_s4west_2026-06-06.csv'; a.click();
+  showToast('📥 Attendance exported.');
+}
+</script>
+</body></html>
